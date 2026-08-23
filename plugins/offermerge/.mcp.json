@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "offermerge": {
+      "type": "http",
+      "url": "https://api.offermerge.com/mcp"
+    }
+  }
+}

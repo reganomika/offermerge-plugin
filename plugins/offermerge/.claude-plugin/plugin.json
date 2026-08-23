@@ -1,0 +1,11 @@
+{
+  "name": "offermerge",
+  "description": "Работа с Offer Merge из Claude Code: свои конспекты и темы, каталог, прогресс, создание билетов, тестов и код-задач. Подключение по OAuth, токены вводить не нужно.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Offer Merge"
+  },
+  "homepage": "https://offermerge.com",
+  "repository": "https://github.com/reganomika/offermerge-plugin",
+  "license": "MIT"
+}

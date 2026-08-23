@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "offermerge",
+  "description": "Плагин Offer Merge для Claude Code: скилл работы с сервисом и размещённый MCP-сервер с подключением по OAuth.",
+  "owner": {
+    "name": "Offer Merge"
+  },
+  "plugins": [
+    {
+      "name": "offermerge",
+      "description": "Работа с Offer Merge из Claude Code: свои конспекты и темы, публичный каталог, прогресс по карточкам, создание билетов, тестов и код-задач. Подключение по OAuth, вводить токены не нужно.",
+      "author": {
+        "name": "Offer Merge"
+      },
+      "source": "./plugins/offermerge",
+      "category": "productivity",
+      "homepage": "https://offermerge.com"
+    }
+  ]
+}
